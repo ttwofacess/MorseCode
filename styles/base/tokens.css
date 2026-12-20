@@ -1,0 +1,13 @@
+/* base/tokens.css — Variables globales (:root).
+   Sin dependencias. Debe importarse primero. */
+
+:root {
+  --bg: #0c0e14;
+  --card: #141821;
+  --line: #252b3a;
+  --text: #e9ecf5;
+  --muted: #8a93ab;
+  --amber: #ffb547;
+  --amber-glow: rgba(255, 181, 71, .55);
+  --blue: #60a5fa;
+}

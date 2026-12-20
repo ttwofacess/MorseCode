@@ -1,0 +1,22 @@
+/* components/chips.css — Ejemplos rápidos (.examples, .chip).
+   Depende de: base/tokens.css */
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.chip {
+  padding: 5px 12px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: #10141d;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.chip:hover {
+  border-color: var(--amber);
+}

@@ -1,0 +1,27 @@
+/* layout/responsive.css — Media queries globales (900px y 520px).
+   Depende de: todos los componentes. Debe importarse al final. */
+
+@media (max-width: 900px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .app {
+    padding: 14px;
+  }
+
+  .settings {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .telegraph {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .keyed {
+    width: 100%;
+  }
+}
