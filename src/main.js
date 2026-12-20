@@ -1,9 +1,10 @@
 import { MORSE } from './morse-dictionary.js'
 import { textToMorse, morseToText, textToLetters } from './morse-translator.js'
 import { unitFor, buildTimeline } from './timeline.js'
-import { play, stop, startKeyTone, stopKeyTone } from './audio.js'
+import { play, stop, isPlaying, startKeyTone, stopKeyTone } from './audio.js'
 import { vibrateFor, stopVibration } from './vibration.js'
 import { createTelegraph } from './telegraph.js'
+import { initPwa } from './pwa.js'
 import { $, renderTape, highlight, clearHighlight, renderAlphabet, renderSettings, updateHoldBar, resetHoldBar } from './ui.js'
 
 const els = {
@@ -164,3 +165,47 @@ if (!('vibrate' in navigator)) {
 
 renderSettings(els)
 refresh()
+
+const getPwaState = () => ({
+  text: els.text.value,
+  morse: els.morse.value,
+  decoded: els.decoded.textContent,
+  wpm: els.wpm.value,
+  tone: els.tone.value,
+  vibrate: els.vibrate.checked,
+  keyWpm: els.keyWpm.value
+})
+
+const restorePwaState = state => {
+  if (typeof state.text === 'string') els.text.value = state.text
+  if (typeof state.morse === 'string') els.morse.value = state.morse
+  if (typeof state.decoded === 'string') els.decoded.textContent = state.decoded
+  if (state.wpm != null) els.wpm.value = state.wpm
+  if (state.tone != null) els.tone.value = state.tone
+  if (state.keyWpm != null) els.keyWpm.value = state.keyWpm
+  const canVibrate = 'vibrate' in navigator
+  els.vibrate.disabled = !canVibrate
+  if (!canVibrate) els.vibrate.checked = false
+  else if (typeof state.vibrate === 'boolean') els.vibrate.checked = state.vibrate
+  renderTape(els.text.value, els.tape)
+  renderSettings(els)
+}
+
+const preparePwaUpdate = () => {
+  stop()
+  stopKeyTone()
+  stopVibration()
+  cancelAnimationFrame(holdFrame)
+  telegraph.state.isDown = false
+  telegraph.clear()
+  resetHoldBar(els.hold)
+  els.key.classList.remove('is-down')
+  resetPlaybackUI()
+}
+
+initPwa({
+  getState: getPwaState,
+  restoreState: restorePwaState,
+  isBusy: () => isPlaying() || telegraph.state.isDown,
+  prepareForUpdate: preparePwaUpdate
+})

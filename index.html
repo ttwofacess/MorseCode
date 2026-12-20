@@ -5,15 +5,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Código Morse</title>
+  <meta name="description" content="Traduce, escucha y teclea mensajes en código Morse como un telegrafista.">
+  <meta name="theme-color" content="#0c0e14">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Morse">
   <link rel="stylesheet" href="styles/main.css">
 </head>
 
 <body>
   <main class="app">
     <header>
-      <h1>Código Morse <span>−− −−− ·−· ··· ·</span></h1>
-      <p>Traduce, escucha y teclea mensajes como un telegrafista</p>
+      <div class="header-copy">
+        <h1>Código Morse <span>−− −−− ·−· ··· ·</span></h1>
+        <p>Traduce, escucha y teclea mensajes como un telegrafista</p>
+      </div>
+      <div class="header-actions">
+        <button class="button update-pending" id="update-pending" type="button" hidden>Actualización pendiente</button>
+        <button class="button install-button" id="install-button" type="button" hidden>Instalar</button>
+      </div>
     </header>
+
+    <section class="update-banner" id="update-banner" aria-label="Actualización de la aplicación" hidden>
+      <p id="update-message">Hay una nueva versión disponible.</p>
+      <div class="update-actions">
+        <button class="button primary" id="update-primary" type="button">Actualizar ahora</button>
+        <button class="button" id="update-later" type="button">Más tarde</button>
+      </div>
+    </section>
 
     <section class="card">
       <div class="row">
@@ -88,6 +111,25 @@
       </section>
     </div>
   </main>
+
+  <p class="pwa-status" id="pwa-status" role="status" aria-live="polite"></p>
+
+  <dialog class="pwa-help" id="install-help" aria-labelledby="install-help-title">
+    <h2 id="install-help-title">Instalar Código Morse</h2>
+    <p id="install-help-text"></p>
+    <form method="dialog">
+      <button class="button primary" type="submit">Entendido</button>
+    </form>
+  </dialog>
+
+  <dialog class="pwa-help" id="update-interrupt" aria-labelledby="update-interrupt-title">
+    <h2 id="update-interrupt-title">Actualización de la aplicación</h2>
+    <p id="update-interrupt-text"></p>
+    <div class="pwa-help-actions">
+      <button class="button" id="update-wait" type="button">Esperar a que termine</button>
+      <button class="button primary" id="update-confirm" type="button">Interrumpir y actualizar</button>
+    </div>
+  </dialog>
 
   <script type="module" src="src/main.js"></script>
 </body>
