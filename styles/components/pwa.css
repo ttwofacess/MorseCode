@@ -1,0 +1,132 @@
+/* components/pwa.css — Botón Instalar y diálogo de instalación manual.
+   Depende de: base/tokens.css, components/button.css */
+
+.install-button {
+  align-self: center;
+  border-color: rgba(255, 181, 71, .45);
+  color: var(--amber);
+}
+
+.install-button:hover {
+  border-color: var(--amber);
+}
+
+.install-button[hidden] {
+  display: none;
+}
+
+.update-pending {
+  align-self: center;
+  border-color: rgba(255, 181, 71, .3);
+  color: var(--amber);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.update-pending:hover {
+  border-color: var(--amber);
+}
+
+.update-pending[hidden] {
+  display: none;
+}
+
+.update-banner {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 181, 71, .45);
+  border-radius: 14px;
+  background: #1b1a17;
+}
+
+.update-banner[hidden] {
+  display: none;
+}
+
+.update-banner p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.update-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pwa-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.pwa-status.is-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 10px 14px;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  transform: translateX(-50%);
+  border: 1px solid rgba(255, 181, 71, .45);
+  border-radius: 12px;
+  background: #1b1a17;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+}
+
+.pwa-help {
+  width: min(430px, calc(100vw - 32px));
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .5);
+}
+
+.pwa-help::backdrop {
+  background: rgba(0, 0, 0, .65);
+}
+
+.pwa-help h2 {
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+.pwa-help p {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pwa-help form {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.pwa-help-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}

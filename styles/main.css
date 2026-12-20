@@ -13,5 +13,6 @@
 @import url('./components/telegraph.css');
 @import url('./components/hint.css');
 @import url('./components/alphabet.css');
+@import url('./components/pwa.css');
 
 @import url('./layout/responsive.css');
