@@ -1,4 +1,4 @@
-const RELEASE = '1.0.0+2026-12-20'
+const RELEASE = '1.0.1+2026-12-20'
 const CACHE_PREFIX = 'morse-code-'
 const CACHE_NAME = `${CACHE_PREFIX}${RELEASE}`
 const SCOPE = self.registration.scope
@@ -42,7 +42,9 @@ const APP_SHELL = [
 let staleCaches = []
 let pendingClients = new Set()
 
-const assetUrl = path => new URL(path, SCOPE).href
+// Cloudflare Pages redirige /index.html a /; la raíz se cachea sin redirección para poder navegar sin conexión.
+const cachePath = path => path === './index.html' ? './' : path
+const assetUrl = path => new URL(cachePath(path), SCOPE).href
 
 const deleteStaleCaches = async () => {
   if (staleCaches.length === 0) return
