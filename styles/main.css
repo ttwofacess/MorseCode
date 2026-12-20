@@ -1,0 +1,17 @@
+/* styles/main.css — Orquestador. Solo @import, en orden crítico:
+   tokens → reset → layout → componentes → responsive */
+
+@import url('./base/tokens.css');
+@import url('./base/reset.css');
+@import url('./layout/app-shell.css');
+
+@import url('./components/card.css');
+@import url('./components/encoder.css');
+@import url('./components/button.css');
+@import url('./components/chips.css');
+@import url('./components/player.css');
+@import url('./components/telegraph.css');
+@import url('./components/hint.css');
+@import url('./components/alphabet.css');
+
+@import url('./layout/responsive.css');

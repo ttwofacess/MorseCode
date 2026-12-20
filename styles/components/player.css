@@ -1,0 +1,73 @@
+/* components/player.css — Lámpara y cinta de reproducción.
+   Depende de: base/tokens.css */
+
+.player {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 14px;
+  background: #0f121a;
+  border: 1px solid var(--line);
+}
+
+.lamp {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #4a3a22, #1d1710);
+  border: 3px solid #2d2618;
+  transition: background .03s, box-shadow .03s;
+}
+
+.lamp.is-on {
+  background: radial-gradient(circle at 35% 30%, #fff5dc, var(--amber) 60%);
+  box-shadow: 0 0 30px 8px var(--amber-glow), 0 0 80px 20px rgba(255, 181, 71, .25);
+  border-color: #ffd28a;
+}
+
+.tape {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scroll-behavior: smooth;
+}
+
+.tape .letter {
+  flex-shrink: 0;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-width: 36px;
+  padding: 6px 6px;
+  border-radius: 8px;
+  background: #171c28;
+  border: 1px solid transparent;
+}
+
+.tape .letter strong {
+  font-size: 16px;
+}
+
+.tape .letter small {
+  font-family: ui-monospace, monospace;
+  color: var(--muted);
+  letter-spacing: .1em;
+  font-size: 13px;
+}
+
+.tape .letter.is-active {
+  border-color: var(--amber);
+  background: #2a2214;
+}
+
+.tape .letter .is-active {
+  color: var(--amber);
+}
+
+.tape .space {
+  flex-shrink: 0;
+  width: 14px;
+}

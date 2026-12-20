@@ -1,0 +1,32 @@
+/* components/alphabet.css — Grid del alfabeto Morse.
+   Depende de: base/tokens.css */
+
+.alphabet {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 6px;
+}
+
+.alphabet button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #10141d;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.alphabet button small {
+  font-family: ui-monospace, monospace;
+  color: var(--amber);
+  font-weight: 400;
+  font-size: 11px;
+}
+
+.alphabet button:hover {
+  border-color: var(--amber);
+}

@@ -1,0 +1,32 @@
+/* components/button.css — Botones globales y variantes .button.
+   Depende de: base/tokens.css */
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.button {
+  padding: 9px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #1c2130;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.button:hover {
+  border-color: #3a4358;
+}
+
+.button.primary {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: #241500;
+}
+
+.button:disabled {
+  opacity: .4;
+  cursor: default;
+}

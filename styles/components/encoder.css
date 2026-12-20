@@ -1,0 +1,55 @@
+/* components/encoder.css — Campos de texto, sliders y ajustes.
+   Depende de: base/tokens.css */
+
+textarea {
+  width: 100%;
+  resize: none;
+  font: inherit;
+  font-size: 18px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #0f121a;
+  color: var(--text);
+  outline: none;
+}
+
+textarea:focus {
+  border-color: var(--amber);
+}
+
+#morse {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 20px;
+  letter-spacing: .08em;
+  color: var(--amber);
+}
+
+.settings {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 14px;
+  align-items: end;
+}
+
+.settings label span {
+  display: flex;
+  justify-content: space-between;
+}
+
+output {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--amber);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}

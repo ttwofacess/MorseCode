@@ -1,0 +1,100 @@
+/* components/telegraph.css — Telégrafo: tecla, código, progreso y decodificación.
+   Depende de: base/tokens.css */
+
+.telegraph {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.key {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: none;
+  background: radial-gradient(circle at 40% 30%, #3b4252, #1a1e29 70%);
+  box-shadow: 0 10px 0 #0a0c12, 0 14px 30px rgba(0, 0, 0, .5), inset 0 2px 0 rgba(255, 255, 255, .1);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  transition: transform .05s, box-shadow .05s;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.key.is-down {
+  transform: translateY(8px);
+  box-shadow: 0 2px 0 #0a0c12, 0 4px 12px rgba(0, 0, 0, .5), 0 0 30px var(--amber-glow);
+  color: var(--amber);
+}
+
+.key span {
+  display: block;
+  font-size: 34px;
+  margin-bottom: 4px;
+}
+
+.keyed {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.code {
+  font-family: ui-monospace, monospace;
+  font-size: 34px;
+  min-height: 44px;
+  color: var(--amber);
+  letter-spacing: .12em;
+}
+
+.hold {
+  height: 6px;
+  border-radius: 6px;
+  background: #0f121a;
+  position: relative;
+  overflow: hidden;
+}
+
+.hold span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  background: var(--blue);
+}
+
+.hold span.is-dash {
+  background: var(--amber);
+}
+
+.hold::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(255, 255, 255, .4);
+}
+
+.decoded {
+  min-height: 52px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #0f121a;
+  border: 1px solid var(--line);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: .05em;
+  overflow-wrap: anywhere;
+}
+
+.decoded:empty::before {
+  content: 'Tu mensaje aparecerá aquí…';
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 15px;
+  letter-spacing: 0;
+}
