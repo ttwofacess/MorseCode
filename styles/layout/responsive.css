@@ -12,6 +12,32 @@
     padding: 14px;
   }
 
+  header {
+    align-items: stretch;
+  }
+
+  .header-copy {
+    flex-basis: 100%;
+  }
+
+  .header-actions {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .header-actions .button {
+    flex: 1 1 100%;
+  }
+
+  .update-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .update-actions .button {
+    flex: 1 1 auto;
+  }
+
   .settings {
     grid-template-columns: 1fr 1fr;
   }

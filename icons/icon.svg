@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Código Morse">
+  <defs>
+    <radialGradient id="bg-amber" cx="0.1" cy="0" r="0.65">
+      <stop offset="0" stop-color="#ffb547" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffb547" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-blue" cx="1" cy="1" r="0.65">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0c0e14"/>
+  <rect width="512" height="512" fill="url(#bg-amber)"/>
+  <rect width="512" height="512" fill="url(#bg-blue)"/>
+  <g fill="#ffb547">
+    <circle cx="142" cy="256" r="38"/>
+    <rect x="196" y="220" width="120" height="72" rx="36"/>
+    <circle cx="370" cy="256" r="38"/>
+  </g>
+</svg>
