@@ -6,24 +6,29 @@ button {
   cursor: pointer;
 }
 
+button:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
 .button {
   padding: 9px 16px;
   border-radius: 12px;
   border: 1px solid var(--line);
-  background: #1c2130;
+  background: var(--control-bg);
   color: var(--text);
   font-weight: 600;
   font-size: 14px;
 }
 
 .button:hover {
-  border-color: #3a4358;
+  border-color: var(--border-hover);
 }
 
 .button.primary {
-  background: var(--amber);
-  border-color: var(--amber);
-  color: #241500;
+  background: var(--amber-fill);
+  border-color: var(--primary-border);
+  color: var(--on-amber);
 }
 
 .button:disabled {

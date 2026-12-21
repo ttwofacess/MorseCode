@@ -12,6 +12,6 @@ kbd {
   padding: 1px 6px;
   border-radius: 5px;
   border: 1px solid var(--line);
-  background: #1c2130;
+  background: var(--control-bg);
   color: var(--text);
 }
