@@ -1,13 +1,121 @@
-/* base/tokens.css — Variables globales (:root).
-   Sin dependencias. Debe importarse primero. */
+/* base/tokens.css — Variables globales y temas (:root).
+   Sin dependencias. Debe importarse primero.
+   Tema oscuro por defecto; :root[data-theme="light"] activa la variante clara. */
 
 :root {
+  color-scheme: dark;
+
+  /* Superficies y bordes */
   --bg: #0c0e14;
   --card: #141821;
   --line: #252b3a;
+  --surface: #0f121a;
+  --control-bg: #1c2130;
+  --chip-bg: #10141d;
+  --tape-letter-bg: #171c28;
+  --tape-active-bg: #2a2214;
+  --accent-wash: #1b1a17;
+  --border-hover: #3a4358;
+
+  /* Texto */
   --text: #e9ecf5;
   --muted: #8a93ab;
+  --on-amber: #241500;
+
+  /* Acento */
   --amber: #ffb547;
+  --amber-fill: #ffb547;
+  --amber-lamp: #ffb547;
+  --amber-border: rgba(255, 181, 71, .45);
+  --amber-border-soft: rgba(255, 181, 71, .3);
   --amber-glow: rgba(255, 181, 71, .55);
+  --lamp-glow-outer: rgba(255, 181, 71, .25);
+  --primary-border: #ffb547;
   --blue: #60a5fa;
+
+  /* Fondos con degradado */
+  --bg-glow-amber: rgba(255, 181, 71, .08);
+  --bg-glow-blue: rgba(96, 165, 250, .08);
+
+  /* Lámpara */
+  --lamp-off-light: #4a3a22;
+  --lamp-off-dark: #1d1710;
+  --lamp-off-border: #2d2618;
+  --lamp-on-highlight: #fff5dc;
+  --lamp-on-border: #ffd28a;
+
+  /* Tecla del telégrafo */
+  --key-light: #3b4252;
+  --key-dark: #1a1e29;
+  --key-base-shadow: #0a0c12;
+  --key-drop-shadow: rgba(0, 0, 0, .5);
+  --key-inset: rgba(255, 255, 255, .1);
+
+  /* Barra de pulsación sostenida */
+  --hold-bg: #0f121a;
+  --hold-marker: rgba(255, 255, 255, .4);
+
+  /* Sombras y diálogos */
+  --shadow-soft: rgba(0, 0, 0, .45);
+  --shadow-strong: rgba(0, 0, 0, .5);
+  --backdrop: rgba(0, 0, 0, .65);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* Superficies y bordes */
+  --bg: #f4f1e8;
+  --card: #fffdf7;
+  --line: #978e79;
+  --surface: #f5f1e6;
+  --control-bg: #ffffff;
+  --chip-bg: #f0ecdf;
+  --tape-letter-bg: #ece6d6;
+  --tape-active-bg: #fdf0d8;
+  --accent-wash: #fff6e3;
+  --border-hover: #6b6250;
+
+  /* Texto */
+  --text: #1b1e28;
+  --muted: #5b6172;
+  --on-amber: #241500;
+
+  /* Acento */
+  --amber: #8a4f00;
+  --amber-fill: #ffb547;
+  --amber-lamp: #ffb547;
+  --amber-border: rgba(138, 79, 0, .45);
+  --amber-border-soft: rgba(138, 79, 0, .3);
+  --amber-glow: rgba(196, 112, 0, .35);
+  --lamp-glow-outer: rgba(230, 145, 20, .35);
+  --primary-border: #8a4f00;
+  --blue: #2563eb;
+
+  /* Fondos con degradado */
+  --bg-glow-amber: rgba(255, 181, 71, .18);
+  --bg-glow-blue: rgba(96, 165, 250, .12);
+
+  /* Lámpara */
+  --lamp-off-light: #ece4d2;
+  --lamp-off-dark: #c7bda8;
+  --lamp-off-border: #978e79;
+  --lamp-on-highlight: #fff5dc;
+  --lamp-on-border: #b36b00;
+
+  /* Tecla del telégrafo */
+  --key-light: #ffffff;
+  --key-dark: #d6cebc;
+  --key-base-shadow: #a79d86;
+  --key-drop-shadow: rgba(80, 65, 35, .28);
+  --key-inset: rgba(255, 255, 255, .75);
+
+  /* Barra de pulsación sostenida */
+  --hold-bg: #e5decd;
+  --hold-marker: rgba(0, 0, 0, .35);
+
+  /* Sombras y diálogos */
+  --shadow-soft: rgba(70, 55, 25, .2);
+  --shadow-strong: rgba(70, 55, 25, .28);
+  --backdrop: rgba(35, 28, 15, .4);
 }
