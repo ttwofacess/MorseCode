@@ -26,7 +26,12 @@
   }
 
   .header-actions .button {
-    flex: 1 1 100%;
+    flex: 1 1 auto;
+  }
+
+  .theme-switch {
+    flex: 0 0 auto;
+    margin-left: auto;
   }
 
   .update-banner {

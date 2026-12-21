@@ -1,4 +1,4 @@
-const RELEASE = '1.0.1+2026-12-20'
+const RELEASE = '1.1.1+2026-12-21'
 const CACHE_PREFIX = 'morse-code-'
 const CACHE_NAME = `${CACHE_PREFIX}${RELEASE}`
 const SCOPE = self.registration.scope
@@ -17,6 +17,7 @@ const APP_SHELL = [
   './src/pwa-install.js',
   './src/pwa-updates.js',
   './src/ui.js',
+  './src/theme.js',
   './src/morse-dictionary.js',
   './src/morse-translator.js',
   './src/timeline.js',
@@ -36,7 +37,8 @@ const APP_SHELL = [
   './styles/components/telegraph.css',
   './styles/components/hint.css',
   './styles/components/alphabet.css',
-  './styles/components/pwa.css'
+  './styles/components/pwa.css',
+  './styles/components/theme-toggle.css'
 ]
 
 let staleCaches = []

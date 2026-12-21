@@ -12,7 +12,7 @@
   padding: 5px 12px;
   border-radius: 99px;
   border: 1px solid var(--line);
-  background: #10141d;
+  background: var(--chip-bg);
   color: var(--text);
   font-size: 13px;
 }

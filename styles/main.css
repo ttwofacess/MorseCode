@@ -14,5 +14,6 @@
 @import url('./components/hint.css');
 @import url('./components/alphabet.css');
 @import url('./components/pwa.css');
+@import url('./components/theme-toggle.css');
 
 @import url('./layout/responsive.css');
