@@ -17,6 +17,7 @@ const APP_SHELL = [
   './src/pwa-install.js',
   './src/pwa-updates.js',
   './src/ui.js',
+  './src/theme.js',
   './src/morse-dictionary.js',
   './src/morse-translator.js',
   './src/timeline.js',

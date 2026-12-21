@@ -7,6 +7,21 @@
   <title>Código Morse</title>
   <meta name="description" content="Traduce, escucha y teclea mensajes en código Morse como un telegrafista.">
   <meta name="theme-color" content="#0c0e14">
+  <script>
+    (() => {
+      const key = 'morse-code-theme'
+      let theme = 'dark'
+      try {
+        const saved = localStorage.getItem(key)
+        if (saved === 'dark' || saved === 'light') theme = saved
+      } catch {
+        /* Sin almacenamiento disponible se usa el tema oscuro. */
+      }
+      document.documentElement.dataset.theme = theme
+      const meta = document.querySelector('meta[name="theme-color"]')
+      if (meta) meta.setAttribute('content', theme === 'light' ? '#f4f1e8' : '#0c0e14')
+    })()
+  </script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">

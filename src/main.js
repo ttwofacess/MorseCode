@@ -5,7 +5,10 @@ import { play, stop, isPlaying, startKeyTone, stopKeyTone } from './audio.js'
 import { vibrateFor, stopVibration } from './vibration.js'
 import { createTelegraph } from './telegraph.js'
 import { initPwa } from './pwa.js'
+import { initTheme } from './theme.js'
 import { $, renderTape, highlight, clearHighlight, renderAlphabet, renderSettings, updateHoldBar, resetHoldBar } from './ui.js'
+
+initTheme()
 
 const els = {
   text: $('#text'), morse: $('#morse'), tape: $('#tape'),
