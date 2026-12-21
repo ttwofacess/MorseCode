@@ -47,6 +47,7 @@
   /* Tecla del telégrafo */
   --key-light: #3b4252;
   --key-dark: #1a1e29;
+  --key-text: #aab3c9;
   --key-base-shadow: #0a0c12;
   --key-drop-shadow: rgba(0, 0, 0, .5);
   --key-inset: rgba(255, 255, 255, .1);
@@ -67,7 +68,7 @@
   /* Superficies y bordes */
   --bg: #f4f1e8;
   --card: #fffdf7;
-  --line: #978e79;
+  --line: #938a75;
   --surface: #f5f1e6;
   --control-bg: #ffffff;
   --chip-bg: #f0ecdf;
@@ -99,20 +100,21 @@
   /* Lámpara */
   --lamp-off-light: #ece4d2;
   --lamp-off-dark: #c7bda8;
-  --lamp-off-border: #978e79;
+  --lamp-off-border: #938a75;
   --lamp-on-highlight: #fff5dc;
   --lamp-on-border: #b36b00;
 
   /* Tecla del telégrafo */
   --key-light: #ffffff;
   --key-dark: #d6cebc;
+  --key-text: #3f4656;
   --key-base-shadow: #a79d86;
   --key-drop-shadow: rgba(80, 65, 35, .28);
   --key-inset: rgba(255, 255, 255, .75);
 
   /* Barra de pulsación sostenida */
   --hold-bg: #e5decd;
-  --hold-marker: rgba(0, 0, 0, .35);
+  --hold-marker: rgba(0, 0, 0, .5);
 
   /* Sombras y diálogos */
   --shadow-soft: rgba(70, 55, 25, .2);

@@ -15,7 +15,7 @@
   border: none;
   background: radial-gradient(circle at 40% 30%, var(--key-light), var(--key-dark) 70%);
   box-shadow: 0 10px 0 var(--key-base-shadow), 0 14px 30px var(--key-drop-shadow), inset 0 2px 0 var(--key-inset);
-  color: var(--muted);
+  color: var(--key-text);
   font-size: 13px;
   font-weight: 600;
   transition: transform .05s, box-shadow .05s;
