@@ -117,19 +117,23 @@ els.key.addEventListener('pointerup', keyUp)
 els.key.addEventListener('pointercancel', keyUp)
 els.key.addEventListener('contextmenu', event => event.preventDefault())
 
-const isTyping = target => target.matches('input, textarea')
+const isInteractive = target =>
+  target instanceof Element &&
+  Boolean(target.closest('button, input, textarea, select, a[href], summary, [contenteditable], [role="button"], [role="switch"]'))
 
 document.addEventListener('keydown', event => {
-  if (event.code !== 'Space' || isTyping(event.target)) return
+  if (event.code !== 'Space' || isInteractive(event.target)) return
   event.preventDefault()
   if (!event.repeat) keyDown()
 })
 
 document.addEventListener('keyup', event => {
-  if (event.code !== 'Space' || isTyping(event.target)) return
+  if (event.code !== 'Space' || !telegraph.state.isDown) return
   event.preventDefault()
   keyUp()
 })
+
+window.addEventListener('blur', keyUp)
 
 els.clear.addEventListener('click', () => {
   telegraph.clear()
