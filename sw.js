@@ -1,4 +1,4 @@
-const RELEASE = '1.1.0+2026-12-21'
+const RELEASE = '1.1.1+2026-12-21'
 const CACHE_PREFIX = 'morse-code-'
 const CACHE_NAME = `${CACHE_PREFIX}${RELEASE}`
 const SCOPE = self.registration.scope
